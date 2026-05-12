@@ -1,0 +1,61 @@
+Aim:
+To create a simple text-based Hangman game where the player guesses a hidden word one letter at a time.
+Concepts Used:
+ 1. Random Module
+Used to select a random word from a predefined list.
+ 2. Lists
+Used to store predefined words, guessed letters, and hidden word characters.
+ 3. Strings
+Words are stored as strings and guessed letters are compared with characters in the word.
+ 4. While Loop
+Repeats the game until the player guesses the word or all chances are completed.
+ 5. If-Else Statements
+Used to check correct guesses, wrong guesses, and repeated guesses.
+ Algorithm:
+1. Import the random module.
+2. Create a list of predefined words.
+3. Select a random word.
+4. Create empty spaces using underscores.
+5. Allow the player to guess one letter at a time.
+6. Check whether the guessed letter is correct.
+7. Update the hidden word if the guess is correct.
+8. Increase wrong guess count if the guess is incorrect.
+9. Repeat the process until:
+   * the word is guessed, or
+   * 6 wrong guesses are completed.
+10. Display the final result.
+ Variables Used:
+
+| Variable          | Purpose                                  |
+| ----------------- | ---------------------------------------- |
+| words             | Stores predefined words                  |
+| word              | Randomly selected word                   |
+| guessed_letters   | Stores guessed letters                   |
+| incorrect_guesses | Counts wrong guesses                     |
+| max_guesses       | Maximum allowed wrong guesses            |
+| hidden_word       | Displays guessed letters and underscores |
+
+ Features of the Program:
+* Random word selection
+* Maximum 6 wrong attempts
+* Prevents repeated guesses
+* Displays current progress
+* Simple console-based game
+ Advantages:
+* Easy to understand
+* Improves logical thinking
+* Demonstrates Python basics
+* Interactive and fun
+ Limitations:
+* Uses only predefined words
+* No graphics or sound
+* Single-player game
+ Sample Output:
+Welcome to Hangman Game!
+Word: _ _ _ _ _
+Incorrect guesses left: 6
+Enter a letter: a
+Correct guess!
+Word: a _ _ _ _
+ Conclusion:
+The Hangman game is a beginner-friendly Python project that demonstrates the use of loops, conditions, lists, strings, and random functions. It helps in understanding basic game logic and user interaction in Python.
